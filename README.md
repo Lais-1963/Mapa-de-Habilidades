@@ -1,0 +1,1 @@
+O projeto consiste na identificação, interpretação e análise de habilidades pessoais e profissionais fornecidas, organizando-as em categorias, ampliando-as com base em formação e experiência informadas, cruzando-as com demandas reais do mercado e estruturando um plano de monetização prático e aplicável; com utilização do Copilot.
